@@ -21,7 +21,7 @@ var fsd=Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype,"src");Objec
 var of=window.fetch;window.fetch=function(u,o){var s=typeof u==="string"?u:(u&&u.url)||"";var k=key(s);if(k)return of(A[k]);var pk=pkey(s);if(pk)return Promise.resolve(new Response(P[pk],{status:200,headers:{"Content-Type":"text/html; charset=utf-8"}}));return of.apply(this,arguments)};
 function fixAll(root){[].forEach.call((root||document).querySelectorAll('img[src*="img/"]:not([srcset])'),function(im){var k=key(im.getAttribute("src"));if(k){sa.call(im,"srcset",A[k]+" 1x");im.__ds=1}})}
 document.addEventListener("DOMContentLoaded",function(){fixAll();new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes"){var t=m.target;if(t.tagName==="IMG"&&!t.getAttribute("srcset")){var k=key(t.getAttribute("src"));if(k){sa.call(t,"srcset",A[k]+" 1x");t.__ds=1}}}else m.addedNodes.forEach(function(n){if(n.nodeType===1){if(n.tagName==="IMG")fixAll(n.parentNode||document);else fixAll(n)}})})}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["src"]})});
-})();</script>
+})();</script><style id="ldhide">html.ld body{visibility:hidden}html.ld{background:#fff}html.ld::after{content:"사양서를 불러오는 중…";visibility:visible;position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:500 15px/1.4 sans-serif;color:#5f6369}</style><script>document.documentElement.classList.add("ld");window.__ldOff=function(){document.documentElement.classList.remove("ld")};setTimeout(window.__ldOff,6000)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
@@ -1269,5 +1269,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 setTimeout(fix,800);new MutationObserver(sch).observe(document.documentElement,{childList:true,subtree:true})})();
 
 ;(function(){var st=document.createElement("style");st.textContent="html body .lkb,html body .d3btn,html body .d3btn2,html body .kitbaseb{color:#e8590c!important}@keyframes lknudge{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(3px,-3px)}90%{transform:translate(0,0)}}html body .lkb::after,html body .d3btn::after,html body .d3btn2::after,html body .kitbaseb::after{animation:lknudge 1.8s ease-in-out infinite}@media (prefers-reduced-motion:reduce){html body .lkb::after,html body .d3btn::after,html body .d3btn2::after,html body .kitbaseb::after{animation:none}}";document.head.appendChild(st)})();
+
+;(function(){function off(){requestAnimationFrame(function(){requestAnimationFrame(function(){window.__ldOff&&window.__ldOff()})})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",off);else off()})();
 </script></body>
 </html>
